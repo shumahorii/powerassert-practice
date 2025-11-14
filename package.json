@@ -1,0 +1,24 @@
+{
+  "name": "powerassert-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test/success-cases.js --reporter spec",
+    "test:all": "mocha test/mocha-test.js --reporter spec",
+    "demo:basic": "ts-node src/basic-assertion.ts",
+    "demo:detailed": "ts-node src/detailed-assertion.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/power-assert": "^1.5.12",
+    "espower-typescript": "^10.0.1",
+    "mocha": "^11.7.5",
+    "power-assert": "^1.6.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
